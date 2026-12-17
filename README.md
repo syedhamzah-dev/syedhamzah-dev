@@ -71,6 +71,7 @@
 ## 🧪 More Projects & Experiments
 
 <!-- AUTO-MORE-PROJECTS-START -->
+- [khidki](https://github.com/syedhamzah-dev/khidki) · ⭐ 0
 - [super__rr__selection](https://github.com/syedhamzah-dev/super__rr__selection) — Data-driven cricket analytics system to identify and rank IPL and T20I batters and bowlers based on their performance under high-pressure match situations using Python, statistical analysis, and interactive visualizations. · Jupyter Notebook · ⭐ 0
 - [my_repo](https://github.com/syedhamzah-dev/my_repo) · HTML · ⭐ 0
 - [Marks-Calculator](https://github.com/syedhamzah-dev/Marks-Calculator) · Java · ⭐ 0
